@@ -1,4 +1,9 @@
-# Hassan Tech Labs
+<p align="center">
+  <img src="./assets/HTL-Avatar.jpg" width="144" alt="HTL hexagonal monogram">
+</p>
+
+<h1 align="center">Hassan Tech Labs</h1>
+<p align="center"><strong>Real Technology. Practical Solutions.</strong></p>
 
 I'm Hassan, an IT leader in Chicago. I use my home lab to troubleshoot Windows and Linux systems, automate routine checks, and turn what I learn into practical tutorials.
 
